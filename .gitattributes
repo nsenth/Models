@@ -1,0 +1,5 @@
+models/metrabs_eff2l_384px_800k_28ds_pytorch.tar.gz filter=lfs diff=lfs merge=lfs -text
+Models/metrabs_eff2l_384px_800k_28ds_pytorch.tar.gz filter=lfs diff=lfs merge=lfs -text
+metrabs_eff2l_384px_800k_28ds_pytorch.tar.gz filter=lfs diff=lfs merge=lfs -text
+*.tar.gz filter=lfs diff=lfs merge=lfs -text
+.tar.gz filter=lfs diff=lfs merge=lfs -text
